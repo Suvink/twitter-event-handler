@@ -1,0 +1,16 @@
+{
+  "name": "simplified-sm-bot",
+  "version": "1.0.0",
+  "description": "Simplified Twitter Hashtag Monitor - Blog Tutorial Version",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "@google-cloud/language": "^6.0.2",
+    "axios": "^1.7.7",
+    "dotenv": "^17.2.2",
+    "express": "^4.19.2"
+  }
+}
